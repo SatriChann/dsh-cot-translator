@@ -1,0 +1,11 @@
+# One Host row (the translator service) plus the browser half that draws the
+# Translate and Summary actions in expanded reasoning. The browser bundle is
+# discovered from package.json's dsh.client declaration.
+- insert:
+    - id: cot-translator
+      name: 'dsh-cot-translator'
+      config:
+        provider: openai
+        targetLanguage: auto
+        openaiBaseUrl: http://127.0.0.1:11434/v1
+        openaiModel: translategemma:4b-8k

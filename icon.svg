@@ -1,0 +1,8 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reasoning translation and summary">
+  <rect x="5" y="5" width="19" height="13" rx="4" fill="#E8A64A"/>
+  <path d="M9.5 17v4.2a1 1 0 0 0 1.6.8l4.2-3.2v-1.8H9.5Z" fill="#E8A64A"/>
+  <path d="M10 9.5h8M10 13h5" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>
+  <rect x="12.5" y="16" width="18.5" height="12.5" rx="4" fill="#3E7CC4"/>
+  <path d="M26.5 28.1v3.8a1 1 0 0 1-1.6.8l-4.4-3.4v-1.2h6Z" fill="#3E7CC4"/>
+  <path d="M19 22.2h5.6M22.9 19.8l2.4 2.4-2.4 2.4" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning translation and summary",
+    "description": "Translates expanded reasoning in sentence-sized chunks or summarizes it in Chinese while keeping Markdown code unchanged. Choose Bing, MyMemory, an OpenAI-compatible service (default local Ollama), or the current conversation model as the provider; Summary is available at the top and bottom of expanded reasoning, and holding Translate or Summary also uses the current conversation model."
+  }
+}
