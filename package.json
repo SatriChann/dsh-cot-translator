@@ -2,7 +2,7 @@
   "name": "dsh-cot-translator",
   "version": "1.5.0",
   "type": "module",
-  "description": "Translates expanded reasoning in sentence-sized chunks or summarizes it in Chinese while keeping Markdown code unchanged. Supports Bing, MyMemory, an OpenAI-compatible server such as local Ollama, and the current conversation model; long-press actions use the current conversation model.",
+  "description": "Translates expanded reasoning in chunks without changing Markdown code, or summarizes it in Chinese. Translation supports Bing, MyMemory, an OpenAI-compatible server such as local Ollama, or the current conversation model; summaries use the OpenAI-compatible server or the current conversation model, and long-press actions use the current conversation model.",
   "homepage": "https://github.com/XukuFuku/dsh-cot-translator#readme",
   "repository": {
     "type": "git",
